@@ -1,0 +1,1 @@
+React Native setup for Mobile Application Development assignment
